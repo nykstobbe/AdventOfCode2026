@@ -1,7 +1,7 @@
-﻿namespace Shared
+﻿namespace Shared;
+
+public interface IPuzzle
 {
-	public interface IPuzzle
-	{
-		public void Solve();
-	}
+	public void Solve();
 }
+
