@@ -7,6 +7,8 @@ public struct Coord(int x, int y)
 
 	public static Coord operator +(Coord a, Coord b) => new(a.X + b.X, a.Y + b.Y);
 	public static Coord operator -(Coord a, Coord b) => new(a.X - b.X, a.Y - b.Y);
+	public static Coord operator *(Coord a, Coord b) => new(a.X * b.X, a.Y * b.Y);
+	public static Coord operator *(Coord a, int b) => new(a.X * b, a.Y * b);
 
 	public static bool operator ==(Coord a, Coord b) => a.X == b.X && a.Y == b.Y;
 	public static bool operator !=(Coord a, Coord b) => a.X != b.X || a.Y != b.Y;

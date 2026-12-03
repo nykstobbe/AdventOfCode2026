@@ -9,6 +9,8 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Shared", "Shared\Shared.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayTwo", "DayTwo\DayTwo.csproj", "{A1ABB06B-E204-411D-8E96-51080E8D7A21}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DayThree", "DayThree\DayThree.csproj", "{B30EA3F8-3E07-490D-9CFE-9246B155395A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{A1ABB06B-E204-411D-8E96-51080E8D7A21}.Release|x64.Build.0 = Release|Any CPU
 		{A1ABB06B-E204-411D-8E96-51080E8D7A21}.Release|x86.ActiveCfg = Release|Any CPU
 		{A1ABB06B-E204-411D-8E96-51080E8D7A21}.Release|x86.Build.0 = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|x64.Build.0 = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Debug|x86.Build.0 = Debug|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|x64.ActiveCfg = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|x64.Build.0 = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|x86.ActiveCfg = Release|Any CPU
+		{B30EA3F8-3E07-490D-9CFE-9246B155395A}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
